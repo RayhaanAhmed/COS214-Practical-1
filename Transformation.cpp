@@ -6,7 +6,7 @@ Transformation::Transformation(std::string name){
     this->name = name;
 }
 
-std::string Transformation::getName(){
+std::string Transformation::getName() const{
     return name;
 }
 
