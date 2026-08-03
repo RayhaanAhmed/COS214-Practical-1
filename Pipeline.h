@@ -1,7 +1,7 @@
 #ifndef PIPELINE_H
 #define PIPELINE_H
 #include "ConnectorFactory.h"
-//#include "Transformation.h"
+#include "Transformation.h"
 #include <vector>
 #include <string>
 

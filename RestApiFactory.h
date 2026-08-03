@@ -1,5 +1,5 @@
 #ifndef RESTAPIFACTORY_H
-#define RESRAPIFACTORY_H
+#define RESTAPIFACTORY_H
 
 #include "ConnectorFactory.h"
 

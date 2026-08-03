@@ -4,7 +4,8 @@
 #include "Pipeline.h"
 
 class StreamingPipeline : public Pipeline {
-
+public:
+    StreamingPipeline(ConnectorFactory* factory);
 protected:
     void extract() override;
     void load() override;
