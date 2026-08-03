@@ -6,7 +6,7 @@ class DeduplicateStep : public Transformation{
     public:
         DeduplicateStep();
         Transformation* clone() const;
-        std::vector<std::string> apply(vector<std::string> records);
+        std::vector<std::string> apply(std::vector<std::string> records);
 };
 
 #endif

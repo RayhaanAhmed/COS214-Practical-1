@@ -11,5 +11,5 @@ Transformation* AggregateByRegionStep::clone() const{
 }
 
 std::vector<std::string> AggregateByRegionStep::apply(std::vector<std::string> records){
-    return { "COUNT=" + to_string(records.size()) };
+    return { "COUNT=" + std::to_string(records.size()) };
 }

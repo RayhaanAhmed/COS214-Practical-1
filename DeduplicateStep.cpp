@@ -11,7 +11,7 @@ Transformation* DeduplicateStep::clone() const{
     return new DeduplicateStep();
 }
 
-vector<string> DeduplicateStep::apply(vector<string> records){
+std::vector<std::string> DeduplicateStep::apply(std::vector<std::string> records){
     std::vector<std::string> outcome;
 
     for (size_t i = 0; i < records.size(); i++){
